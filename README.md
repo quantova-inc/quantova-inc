@@ -1,8 +1,8 @@
 <div align="center">
 
-# Quantova Inc.
+# QLaboratory
 
-Quantova Inc. is a United States based cryptographic engineering organization and the owner of the intellectual property behind the Quantova Organization at https://github.com/Quantova. Its subject is the security of cryptography against the quantum computer, the threat a quantum adversary poses to the digital signatures and key exchange the world relies on today, and the replacement of those primitives with schemes that hold against it. The work reaches from the post quantum standards published by NIST to the blockchain infrastructure built upon them and the records and settlement that infrastructure secures without a trusted operator.
+QLaboratory, QLabs for short, is a global quantum security company based in the United Kingdom, the European Union, Japan and the United States. Its subject is the security of cryptography against the quantum computer, the threat a quantum adversary poses to the digital signatures and key exchange the world relies on today, and the replacement of those primitives with schemes that hold against it. QLabs moves governments, banks and the protocols the world runs on to the post quantum standards published by NIST and hands back the signed evidence that the work meets them. QLabs built Quantova, a post quantum network that proves the cryptography holds in a live system, and the work reaches from the standards to the blockchain infrastructure built upon them and the records and settlement it secures without a trusted operator.
 
 ![Followers](https://img.shields.io/github/followers/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=000000&color=000000)
 ![Stars](https://img.shields.io/github/stars/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=000000&color=000000)
@@ -11,15 +11,9 @@ Quantova Inc. is a United States based cryptographic engineering organization an
 
 ---
 
-## QLabs
-
-QLaboratory, QLabs for short, is how this work reaches governments, banks and regulated institutions. Where Quantova builds and proves the post quantum cryptography, QLabs takes it to the organisations that have to migrate, moves them onto the post quantum standards set by NIST, and hands back the signed evidence that the work holds. Readiness, migration, hardening and conformance, delivered as software the institution runs itself. The record of this work sits across the repositories here and at qlaboratory.io.
-
----
-
 ## Ownership and Attribution
 
-Quantova Inc. and this account are owned and operated solely by LAA.
+Quantova Inc. is the engineering entity behind QLaboratory and this account, and it is owned and operated solely by LAA.
 
 LAA is the author and engineer behind every Quantova contribution, every fix, and the design and build of the entire Quantova stack. LAA stands for the owner's initials and refers to one person. Quantova Inc. is not a team. No other individual or party manages, operates, signs for, or contributes under this account. All code published here, all contributions submitted to external projects, and all statements made under this name originate from LAA alone. LAA specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms, and the building of quantum safe tools for the wider cryptography industry.
 
@@ -73,4 +67,4 @@ Do not send links or attachments to that address. Any message that carries a lin
 
 ---
 
-<sub>Quantova Inc. Owned and operated by LAA. Secured by post quantum cryptography.</sub>
+<sub>QLaboratory. Secured by post quantum cryptography.</sub>
