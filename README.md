@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://quantova.org/static/images/home/hom2.a04af8931878.webp" width="100%" alt="Quantova post quantum blockchain"/>
-
-<br/>
-
 # Quantova Inc.
 
 Quantova Inc. is a United States based cryptographic engineering organization and the owner of the intellectual property behind the Quantova Organization at https://github.com/Quantova. Its subject is the security of cryptography against the quantum computer, the threat a quantum adversary poses to the digital signatures and key exchange the world relies on today, and the replacement of those primitives with schemes that hold against it. The work reaches from the post quantum standards published by NIST to the blockchain infrastructure built upon them and the records and settlement that infrastructure secures without a trusted operator.
@@ -12,6 +8,12 @@ Quantova Inc. is a United States based cryptographic engineering organization an
 ![Stars](https://img.shields.io/github/stars/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=000000&color=000000)
 
 </div>
+
+---
+
+## QLabs
+
+QLaboratory, QLabs for short, is how this work reaches governments, banks and regulated institutions. Where Quantova builds and proves the post quantum cryptography, QLabs takes it to the organisations that have to migrate, moves them onto the post quantum standards set by NIST, and hands back the signed evidence that the work holds. Readiness, migration, hardening and conformance, delivered as software the institution runs itself. The record of this work sits across the repositories here and at qlaboratory.io.
 
 ---
 
