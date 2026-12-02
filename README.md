@@ -2,7 +2,7 @@
 
 # QLaboratory
 
-#### Post quantum security for governments, banks and the protocols the world runs on
+#### A post quantum research and development laboratory for governments, banks and protocols
 
 <br/>
 
@@ -21,25 +21,32 @@
 
 <div align="center">
 
-**QLaboratory is a global quantum security company based in the United Kingdom, the European Union, Japan and the United States.**
+**QLaboratory is a global post quantum security laboratory based in the United Kingdom, the European Union, Japan and the United States.**
 
 </div>
 
-The quantum computer breaks the digital signatures and key exchange that protect money, records and identity today. QLabs moves governments, banks and regulated institutions to the cryptography that holds against it, and hands back the signed evidence that the work meets the standards set by NIST. Readiness, migration, hardening and conformance, delivered as software the institution runs itself.
+The quantum computer breaks the digital signatures and key exchange that protect money, records and identity today. QLabs builds and ships the cryptographic tooling and the SDKs that move governments, banks and the protocols the world runs on to security that holds against it, and hands back the signed evidence that the work meets the NIST standards. QLaboratory owns Quantova, a post quantum network that proves the cryptography holds in a live system.
 
 ---
 
-## What we build
+## What we ship
 
-QLabs built Quantova, a post quantum network that proves the cryptography holds in a live system. Quantova sits under QLabs and carries the register based QVM and the Quanta smart contract language. Around it QLabs ships the post quantum tooling that institutions use to make the move, the client core, the signing and attestation layer, the conformance suite and the wallet.
+QLabs is the developer hub for the quantum transition, the post quantum SDKs and tooling that engineering teams at governments, banks and protocols build on. Each one runs inside the institution's own systems and is backed by conformance against the standard.
 
 ```text
-Network        Quantova, a post quantum Layer 1 with the register based QVM
-Contracts      Quanta, a post quantum smart contract language and compiler
+SDKs           Post quantum SDKs for governments, banks and protocols
+Tooling        Client core, signing, attestation, conformance and wallet
 Cryptography   ML-KEM, ML-DSA and SLH-DSA under NIST FIPS 203, FIPS 204 and FIPS 205
-Tooling        Client core, attestation, signing, conformance and wallet
+Network        Quantova, the post quantum Layer 1 that QLaboratory owns, with the register based QVM
+Contracts      Quanta, a post quantum smart contract language and compiler
 Language       Rust across the stack, memory safe throughout
 ```
+
+---
+
+## Quantova
+
+QLaboratory owns and builds Quantova, a post quantum Layer 1 network. Quantova carries the register based QVM and the Quanta smart contract language, and the records and settlement it secures run without a trusted operator. It is where QLabs proves the cryptography holds under load.
 
 ---
 
@@ -87,15 +94,15 @@ The full record is at [qlaboratory.io](https://qlaboratory.io).
 
 ---
 
-## Leadership
+## Ownership
 
-QLaboratory is founder led. The cryptography and the contributions published here are the work of its founder and engineering lead, who specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms and the building of quantum safe tools for the wider industry.
+QLaboratory and Quantova are owned by LAA, the founder and engineering lead behind the stack and the contributions published here. LAA specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms and the tooling the cryptography industry needs for the quantum transition.
 
 ---
 
 ## Contact
 
-Enquiries go through [qlaboratory.io](https://qlaboratory.io). QLabs will never ask for a seed phrase, a private key or a password through any channel. Any message that carries a link or an attachment is removed unread, a standing safeguard against phishing.
+Enquiries go through [qlaboratory.io](https://qlaboratory.io). QLabs will never ask for a private key, a credential or a password through any channel. Any message that carries a link or an attachment is removed unread, a standing safeguard against phishing.
 
 ---
 
