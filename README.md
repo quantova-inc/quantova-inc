@@ -25,13 +25,13 @@
 
 </div>
 
-The quantum computer breaks the digital signatures and key exchange that protect money, records and identity today. QLabs builds and ships the cryptographic tooling and the SDKs that move governments, banks and the protocols the world runs on to security that holds against it, and hands back the signed evidence that the work meets the NIST standards. QLaboratory owns Quantova, a post quantum network that proves the cryptography holds in a live system.
+A working quantum computer will break the signatures and key exchange that sit under every bank transfer, every government record and every protocol in production today. QLabs replaces that cryptography before it falls, and proves the replacement with signed conformance against the NIST standards. We ship it as code an institution runs itself, not advice it files away. QLaboratory owns Quantova, the post quantum network where we prove it.
 
 ---
 
 ## What we ship
 
-QLabs is the developer hub for the quantum transition, the post quantum SDKs and tooling that engineering teams at governments, banks and protocols build on. Each one runs inside the institution's own systems and is backed by conformance against the standard.
+QLabs is where engineers come for post quantum tooling. We build the SDKs, the signing and attestation layer, the conformance suite and the wallet, and we keep them current as the standards move. Every piece runs inside the institution's own systems, and every change is a public commit.
 
 ```text
 SDKs           Post quantum SDKs for governments, banks and protocols
@@ -46,7 +46,7 @@ Language       Rust across the stack, memory safe throughout
 
 ## Quantova
 
-QLaboratory owns and builds Quantova, a post quantum Layer 1 network. Quantova carries the register based QVM and the Quanta smart contract language, and the records and settlement it secures run without a trusted operator. It is where QLabs proves the cryptography holds under load.
+We built Quantova to prove our own cryptography in the open. It is a post quantum Layer 1 with a register based virtual machine and its own contract language, Quanta, and it settles records without a trusted operator. QLaboratory owns the Quantova brand. If the primitives hold a live chain, they hold a bank.
 
 ---
 
@@ -82,7 +82,7 @@ QLaboratory owns and builds Quantova, a post quantum Layer 1 network. Quantova c
 
 ## Our record
 
-More than two hundred public contributions to the open source projects that set the bar for secure systems. Every one links to a commit.
+More than two hundred public contributions, each one a commit anyone can open and read.
 
 | Area | Where our work lives |
 | --- | --- |
@@ -96,7 +96,7 @@ The full record is at [qlaboratory.io](https://qlaboratory.io).
 
 ## Ownership
 
-QLaboratory and Quantova are owned by LAA, the founder and engineering lead behind the stack and the contributions published here. LAA specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms and the tooling the cryptography industry needs for the quantum transition.
+QLaboratory and Quantova are owned by LAA, who designs the stack and writes the contributions published here. The work stays on one question, the quantum threat to classical cryptography and the tools that answer it.
 
 ---
 
