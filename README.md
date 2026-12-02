@@ -2,34 +2,56 @@
 
 # QLaboratory
 
-QLaboratory, QLabs for short, is a global quantum security company based in the United Kingdom, the European Union, Japan and the United States. Its subject is the security of cryptography against the quantum computer, the threat a quantum adversary poses to the digital signatures and key exchange the world relies on today, and the replacement of those primitives with schemes that hold against it. QLabs moves governments, banks and the protocols the world runs on to the post quantum standards published by NIST and hands back the signed evidence that the work meets them. QLabs built Quantova, a post quantum network that proves the cryptography holds in a live system, and the work reaches from the standards to the blockchain infrastructure built upon them and the records and settlement it secures without a trusted operator.
+#### Post quantum security for governments, banks and the protocols the world runs on
 
-![Followers](https://img.shields.io/github/followers/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=000000&color=000000)
-![Stars](https://img.shields.io/github/stars/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=000000&color=000000)
+<br/>
+
+![United Kingdom](https://img.shields.io/badge/UNITED_KINGDOM-0C1116?style=for-the-badge&labelColor=0C1116)
+![European Union](https://img.shields.io/badge/EUROPEAN_UNION-0C1116?style=for-the-badge&labelColor=0C1116)
+![Japan](https://img.shields.io/badge/JAPAN-0C1116?style=for-the-badge&labelColor=0C1116)
+![United States](https://img.shields.io/badge/UNITED_STATES-0C1116?style=for-the-badge&labelColor=0C1116)
+
+[![Website](https://img.shields.io/badge/qlaboratory.io-4E86C6?style=for-the-badge&labelColor=0C1116)](https://qlaboratory.io)
+![Followers](https://img.shields.io/github/followers/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=0C1116&color=16212C)
+![Stars](https://img.shields.io/github/stars/quantova-inc?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=0C1116&color=16212C)
 
 </div>
 
 ---
 
-## Ownership and Attribution
+<div align="center">
 
-Quantova Inc. is the engineering entity behind QLaboratory and this account, and it is owned and operated solely by LAA.
+**QLaboratory is a global quantum security company based in the United Kingdom, the European Union, Japan and the United States.**
 
-LAA is the author and engineer behind every Quantova contribution, every fix, and the design and build of the entire Quantova stack. LAA stands for the owner's initials and refers to one person. Quantova Inc. is not a team. No other individual or party manages, operates, signs for, or contributes under this account. All code published here, all contributions submitted to external projects, and all statements made under this name originate from LAA alone. LAA specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms, and the building of quantum safe tools for the wider cryptography industry.
+</div>
+
+The quantum computer breaks the digital signatures and key exchange that protect money, records and identity today. QLabs moves governments, banks and regulated institutions to the cryptography that holds against it, and hands back the signed evidence that the work meets the standards set by NIST. Readiness, migration, hardening and conformance, delivered as software the institution runs itself.
 
 ---
 
-## Scope of Work
+## What we build
+
+QLabs built Quantova, a post quantum network that proves the cryptography holds in a live system. Quantova sits under QLabs and carries the register based QVM and the Quanta smart contract language. Around it QLabs ships the post quantum tooling that institutions use to make the move, the client core, the signing and attestation layer, the conformance suite and the wallet.
 
 ```text
-Network         Quantova, a post quantum Layer 1 blockchain with the register based QVM
-Contracts       Quanta, a post quantum smart contract language and compiler
-Cryptography    ML DSA, ML KEM, and SLH DSA under NIST FIPS 204, 203, and 205
-Tooling         The Quantova post quantum tooling suite, client core, attestation, and wallet
-Contributions   Post quantum fixes and standards upstreamed to major networks and standards bodies
-Language        Rust across the stack, memory safe throughout
-Reference       quantova.org
+Network        Quantova, a post quantum Layer 1 with the register based QVM
+Contracts      Quanta, a post quantum smart contract language and compiler
+Cryptography   ML-KEM, ML-DSA and SLH-DSA under NIST FIPS 203, FIPS 204 and FIPS 205
+Tooling        Client core, attestation, signing, conformance and wallet
+Language       Rust across the stack, memory safe throughout
 ```
+
+---
+
+## Standards
+
+<div align="center">
+
+![FIPS 203](https://img.shields.io/badge/FIPS_203-ML--KEM-4E86C6?style=for-the-badge&labelColor=0C1116)
+![FIPS 204](https://img.shields.io/badge/FIPS_204-ML--DSA-4E86C6?style=for-the-badge&labelColor=0C1116)
+![FIPS 205](https://img.shields.io/badge/FIPS_205-SLH--DSA-4E86C6?style=for-the-badge&labelColor=0C1116)
+
+</div>
 
 ---
 
@@ -37,34 +59,46 @@ Reference       quantova.org
 
 <div align="center">
 
-![Layer-1](https://img.shields.io/badge/LAYER--1-000000?style=for-the-badge&labelColor=000000)
-![QVM](https://img.shields.io/badge/QVM-000000?style=for-the-badge&labelColor=000000)
-![Quanta](https://img.shields.io/badge/QUANTA-000000?style=for-the-badge&labelColor=000000)
-![ML-DSA](https://img.shields.io/badge/ML--DSA-000000?style=for-the-badge&labelColor=000000)
-![Post-Quantum](https://img.shields.io/badge/POST--QUANTUM-000000?style=for-the-badge&labelColor=000000)
-![WASM](https://img.shields.io/badge/WASM-000000?style=for-the-badge&logo=webassembly&logoColor=white&labelColor=000000)
+![Post-Quantum](https://img.shields.io/badge/POST_QUANTUM-0C1116?style=for-the-badge&labelColor=0C1116)
+![Layer-1](https://img.shields.io/badge/LAYER_1-0C1116?style=for-the-badge&labelColor=0C1116)
+![QVM](https://img.shields.io/badge/QVM-0C1116?style=for-the-badge&labelColor=0C1116)
+![Quanta](https://img.shields.io/badge/QUANTA-0C1116?style=for-the-badge&labelColor=0C1116)
 
-![Rust](https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000)
-![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=000000)
-
-![Docker](https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white&labelColor=000000)
-![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000)
-![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=000000)
-![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-000000?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=000000)
-
-Written in Rust. Secure against classical and quantum adversaries, and built to give the cryptography industry the tooling it needs for the quantum transition.
+![Rust](https://img.shields.io/badge/RUST-0C1116?style=for-the-badge&logo=rust&logoColor=white&labelColor=0C1116)
+![Go](https://img.shields.io/badge/GO-0C1116?style=for-the-badge&logo=go&logoColor=white&labelColor=0C1116)
+![Python](https://img.shields.io/badge/PYTHON-0C1116?style=for-the-badge&logo=python&logoColor=white&labelColor=0C1116)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-0C1116?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0C1116)
 
 </div>
 
 ---
 
-## Contact and Conduct
+## Our record
 
-Questions and concerns are handled on the community page of the Quantova website and in the Discord linked there. For a matter that belongs in writing, the address is Support@quantova.org.
+More than two hundred public contributions to the open source projects that set the bar for secure systems. Every one links to a commit.
 
-Do not send links or attachments to that address. Any message that carries a link or a file will be ignored and removed unread, which is a standing safeguard against phishing and malware. Quantova will never ask for a seed phrase, a private key, or a password through any channel.
+| Area | Where our work lives |
+| --- | --- |
+| Governments and agencies | NIST, the NSA, CISA, France ANSSI, the Australian Cyber Security Centre, Japan NICT and JPKI, Thailand ETDA and the Singapore national digital identity |
+| Banking and finance | HSBC, Goldman Sachs, Morgan Stanley, BlackRock, Capital One, GCash and the Mojaloop payments switch |
+| Standards and networks | Ethereum ERC-8443, which QLabs authored and had merged, Bitcoin, Cardano, Midnight, Sigstore and FINOS |
+
+The full record is at [qlaboratory.io](https://qlaboratory.io).
 
 ---
 
+## Leadership
+
+QLaboratory is founder led. The cryptography and the contributions published here are the work of its founder and engineering lead, who specialises in quantum resistance, the analysis of the quantum threat to classical cryptography, post quantum algorithms and the building of quantum safe tools for the wider industry.
+
+---
+
+## Contact
+
+Enquiries go through [qlaboratory.io](https://qlaboratory.io). QLabs will never ask for a seed phrase, a private key or a password through any channel. Any message that carries a link or an attachment is removed unread, a standing safeguard against phishing.
+
+---
+
+<div align="center">
 <sub>QLaboratory. Secured by post quantum cryptography.</sub>
+</div>
