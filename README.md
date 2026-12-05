@@ -94,9 +94,13 @@ The full record is at [qlaboratory.io](https://qlaboratory.io).
 
 ---
 
-## Ownership
+## Ownership and authorship
 
-QLaboratory and Quantova are owned by LAA, who designs the stack and writes the contributions published here. The work stays on one question, the quantum threat to classical cryptography and the tools that answer it.
+QLaboratory is the foundation that owns the technology. Quantova Inc. and the Quantova network are held by QLaboratory, and the entire post quantum stack, from Q-Crypto through the virtual machine, the Quanta language, the QORUS consensus and the client tooling, is the intellectual property of QLaboratory. The technology does not belong to Quantova Inc. Quantova Inc. belongs to QLaboratory.
+
+The work is authored by LAA. LAA is the cryptographer and engineer behind every line of the stack, and every contribution published under this account is theirs. LAA is the name Paul O'Neil is known by in cryptography. The work stays on one question, the quantum threat to classical cryptography and the tools that answer it.
+
+Any use, licence or contribution involving this technology is granted by QLaboratory as its owner, under the authorship of Paul O'Neil.
 
 ---
 
